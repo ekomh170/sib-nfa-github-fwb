@@ -5,6 +5,10 @@
 	<img src="FotoProfile_Eko-Muchamad-Haryono.jpg" alt="Foto Profil Mahasiswa" width="180" style="border-radius: 10px; margin-bottom: 10px;" />
 </div>
 
+<div align="center">
+	<a href="README-profile-comparison-pages.md"><b>Lihat Perbandingan Profil (Asli vs Anime)</b></a>
+</div>
+
 ---
 
 ## Identitas Mahasiswa
